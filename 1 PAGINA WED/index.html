@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baseball Store Nicaragua</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</head>
+ <!-- Google Tag Manager (noscript) -->
+ 
+<body>
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBF4MGGL"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+<header>
+    <h1>Baseball Store Nicaragua</h1>
+    <nav>
+        <a href="#productos">Productos</a>
+        <a href="#accesorios">Accesorios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#carrito">Carrito</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <h2>Todo para tu pasión por el béisbol</h2>
+    <p>Uniformes, guantes, gorras y mucho más.</p>
+</section>
+
+<section id="productos">
+    <h2>Productos Destacados</h2>
+
+    <div class="productos-grid">
+
+        <div class="producto">
+            <img src=https://media.istockphoto.com/id/969583648/es/vector/camiseta-de-b%C3%A9isbol-mock-up.jpg?s=612x612&w=0&k=20&c=WNBU8Oz-t9Vv4YuZDL3L-5jZDkQHMDtt5RBFbL_QdbU= alt="Uniforme">
+            <h3>Uniforme Profesional</h3>
+            <p>$35</p>
+            <button onclick="agregarCarrito('Uniforme Profesional')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://m.media-amazon.com/images/I/619ns83RoNL._AC_UY1000_.jpg "Uniforme">
+            <h3>Pantalones</h3>
+            <p>$35</p>
+            <button onclick="agregarCarrito('Uniforme Profesional')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://static.nike.com/a/images/t_web_pdp_936_v2/f_auto/48492813-b47f-4a20-a76a-013cc1931072/NIKE+ALPHA+EDGE+MOD-TRAP+RHT+F.png alt="Guante">
+            <h3>Guante de Béisbol</h3>
+            <p>$50</p>
+            <button onclick="agregarCarrito('Guante de Béisbol')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/hkp6ipgnphz4m3wmc3yg alt=" Gorra">
+            <h3>Gorra Deportiva</h3>
+            <p>$15</p>
+            <button onclick="agregarCarrito('Gorra Deportiva')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://ae-pic-a1.aliexpress-media.com/kf/S892931cd355744dca5840a7bc45bc250L.jpg alt="Bat">
+            <h3>Bat de Aluminio</h3>
+            <p>$80</p>
+            <button onclick="agregarCarrito('Bat de Aluminio')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://www.shutterstock.com/image-photo/baseball-ball-isolated-on-white-260nw-2571426905.jpg alt="Bat">
+            <h3>Pelotas</h3>
+            <p>$120</p>
+            <button onclick="agregarCarrito('Bat de Aluminio')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://i.ebayimg.com/images/g/-rcAAOSwbwhm9WF5/s-l1200.png alt="Bat">
+            <h3>Mohilas deportivas </h3>
+            <p>$300</p>
+            <button onclick="agregarCarrito('Bat de Aluminio')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://images-na.ssl-images-amazon.com/images/I/61tdymFWHKL._AC_UL375_SR375,375_.jpg alt="Bat">
+            <h3>Zapatos </h3>
+            <p>$150</p>
+            <button onclick="agregarCarrito('Bat de Aluminio')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://i.ebayimg.com/images/g/9s4AAeSwsYppJWco/s-l1200.webp alt="Bat">
+            <h3>Cascos </h3>
+            <p>$180</p>
+            <button onclick="agregarCarrito('Bat de Aluminio')">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src=https://www.felter.mx/cdn/shop/files/Imagen_de_WhatsApp_2024-04-05_a_las_11.43.08_76844116.jpg?v=1712342596 alt="Bat">
+            <h3>Protectores </h3>
+            <p>$50</p>
+            <button onclick="agregarCarrito('Bat de Aluminio')">Agregar</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="carrito">
+    <h2>Carrito de Compras</h2>
+    <ul id="lista-carrito"></ul>
+</section>
+
+<section id="contacto">
+    <h2>Contáctanos
+        8929-9500
+    </h2>
+
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo" required>
+        <textarea placeholder="Mensaje"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Baseball Store Nicaragua</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
